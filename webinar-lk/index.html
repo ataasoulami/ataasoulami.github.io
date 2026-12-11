@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webinaire Gratuit : Apprenez à Investir de Zéro — Ataa Soulami</title>
+  <link rel="icon" type="image/png" href="/MVI.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "x80yu0fxl0");
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange: #F97316;
+      --orange-dark: #EA580C;
+      --black: #0F0F0F;
+      --white: #FFFFFF;
+      --gray: #6B7280;
+      --gray-light: #F9FAFB;
+      --border: #E5E7EB;
+      --banner-height: 56px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      height: 100%;
+      scroll-padding-top: var(--banner-height);
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Source Sans 3', sans-serif;
+      background: var(--white);
+      color: var(--black);
+      min-height: 100vh;
+    }
+
+    .page-header {
+      --banner-height: 56px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      width: 100vw;
+      padding: 0 24px;
+      height: var(--banner-height);
+      background: var(--orange-dark);
+      color: var(--white);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    }
+
+    .page-header span {
+      display: block;
+      max-width: 900px;
+      line-height: 1.1;
+      opacity: 0.98;
+    }
+
+    .page-header-track span[aria-hidden="true"] {
+      display: none;
+    }
+
+    main {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: calc(var(--banner-height, 56px) + 24px) 24px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    /* Headline section */
+    .hero {
+      text-align: left;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 24px;
+      width: 100%;
+      max-width: 100%;
+      flex-wrap: nowrap;
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+      flex: 1 1 0;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: 0;
+      color: var(--black);
+      max-width: 520px;
+    }
+
+    h1 span {
+      display: block;
+    }
+
+    @media (min-width: 760px) {
+      .hero {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 32px;
+        text-align: left;
+      }
+
+      .hero-copy {
+        align-items: flex-start;
+        flex: 1 1 360px;
+      }
+
+      .hero-copy h1 {
+        max-width: 100%;
+      }
+
+      .photo-wrap {
+        width: 180px;
+        height: 180px;
+        flex: 0 0 180px;
+      }
+    }
+
+
+    .photo-wrap {
+      position: relative;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 5px solid #fff;
+      box-shadow: 0 8px 24px rgba(15, 15, 15, 0.1);
+      flex-shrink: 0;
+      background: #F7F7F7;
+    }
+
+    .photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+      background: #fff;
+    }
+
+    .subheadline {
+      display: none;
+    }
+
+    .benefits {
+      display: none;
+    }
+
+    /* Promise */
+    .benefit-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #374151;
+    }
+
+    .benefit-icon {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      background: var(--orange);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    /* Promise */
+    .promise {
+      background: var(--gray-light);
+      border-radius: 8px;
+      padding: 28px 24px;
+      border-left: 4px solid var(--orange);
+      width: 100%;
+    }
+
+    .promise p {
+      font-size: 15px;
+      line-height: 1.75;
+      color: #374151;
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
+
+    /* Form */
+    .form-section {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      background: var(--gray-light);
+      border-radius: 8px;
+      padding: 40px 28px;
+    }
+
+    .takeaways {
+      width: 100%;
+      padding-top: 8px;
+    }
+
+    .takeaways h2 {
+      margin-bottom: 32px;
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      color: var(--black);
+    }
+
+    .takeaways-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .takeaway {
+      min-width: 0;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .takeaway-number {
+      display: block;
+      margin-bottom: 10px;
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--orange-dark);
+    }
+
+    .takeaway h3 {
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--black);
+      overflow-wrap: anywhere;
+    }
+
+    .takeaway p {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--gray);
+      overflow-wrap: anywhere;
+    }
+
+    @media (min-width: 760px) {
+      .takeaways {
+        flex: 0 0 auto;
+        width: min(1120px, calc(100vw - 96px));
+      }
+
+      .takeaway-number {
+        font-size: 40px;
+      }
+
+      .takeaway h3 {
+        font-size: 16px;
+      }
+    }
+
+    .form-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      text-align: center;
+      color: var(--black);
+    }
+
+    .webinar-date {
+      text-align: center;
+      font-size: 14px;
+      color: var(--gray);
+      font-weight: 600;
+      padding: 12px 16px;
+      background: var(--white);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--black);
+      letter-spacing: 0;
+    }
+
+    input {
+      padding: 14px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 15px;
+      color: var(--black);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+    }
+
+    input::placeholder {
+      color: #D1D5DB;
+    }
+
+    .cta-btn {
+      display: block;
+      width: 100%;
+      padding: 16px 28px;
+      background: var(--orange);
+      color: var(--white);
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.18s ease;
+      letter-spacing: 0;
+    }
+
+    .cta-btn:hover {
+      background: var(--orange-dark);
+    }
+
+    .form-microcopy {
+      text-align: center;
+      font-size: 12px;
+      color: var(--gray);
+      line-height: 1.5;
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero { animation: fadeUp 0.5s ease both; }
+    .photo-wrap { animation: fadeUp 0.5s ease 0.1s both; }
+    .benefits { animation: fadeUp 0.5s ease 0.2s both; }
+    .promise { animation: fadeUp 0.5s ease 0.3s both; }
+    .form-section { animation: fadeUp 0.5s ease 0.4s both; }
+
+    @media (min-width: 640px) and (max-width: 759px) {
+      .hero {
+        gap: 16px;
+      }
+
+      .photo-wrap {
+        width: 128px;
+        height: 128px;
+      }
+
+      .hero-copy {
+        flex: 1 1 0;
+      }
+
+      h1 {
+        font-size: 23px;
+      }
+    }
+
+    /* Mobile and narrow tablet */
+    @media (max-width: 639px) {
+      .page-header {
+        justify-content: flex-start;
+        padding: 0;
+      }
+
+      .page-header-track {
+        display: flex;
+        flex: 0 0 auto;
+        width: max-content;
+        animation: banner-marquee 18s linear infinite;
+        will-change: transform;
+      }
+
+      .page-header:hover .page-header-track,
+      .page-header:focus-within .page-header-track {
+        animation-play-state: paused;
+      }
+
+      .page-header span {
+        flex: 0 0 auto;
+        max-width: none;
+        padding-right: 48px;
+      }
+
+      .page-header-track span[aria-hidden="true"] {
+        display: block;
+      }
+
+      @keyframes banner-marquee {
+        to { transform: translateX(-50%); }
+      }
+
+      main {
+        padding: calc(var(--banner-height, 56px) + env(safe-area-inset-top, 0px) + 16px) 16px 28px;
+        gap: 28px;
+      }
+
+      .hero {
+        gap: 16px;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      h1 {
+        font-size: 20px;
+        text-align: center;
+      }
+
+      .hero-copy {
+        width: 100%;
+        align-items: center;
+      }
+
+      .photo-wrap {
+        width: 120px;
+        height: 120px;
+      }
+
+      .form-section {
+        padding: 28px 18px;
+      }
+
+      .takeaways h2 {
+        margin-bottom: 24px;
+        font-size: 23px;
+      }
+
+      .takeaways-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .takeaway {
+        display: grid;
+        grid-template-columns: 42px minmax(0, 1fr);
+        align-items: start;
+        column-gap: 12px;
+        padding-top: 14px;
+      }
+
+      .takeaway-number {
+        grid-row: span 2;
+        margin-bottom: 0;
+        font-size: 30px;
+      }
+
+      .takeaway h3 {
+        padding-top: 3px;
+      }
+
+      .takeaway p {
+        grid-column: 2;
+        margin-top: 5px;
+      }
+
+      .cta-btn {
+        padding: 14px 24px;
+        font-size: 15px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="page-header-track">
+      <span>Samedi 19 décembre · 20h00 heure du Maroc · Webinaire GRATUIT</span>
+      <span aria-hidden="true">Samedi 19 décembre · 20h00 heure du Maroc · Webinaire GRATUIT</span>
+    </div>
+  </header>
+  <main>
+
+    <!-- Headline & Photo -->
+    <div class="hero">
+      <div class="photo-wrap">
+        <img src="/photo.png" alt="Ataa Soulami" />
+      </div>
+
+      <div class="hero-copy">
+        <h1><span>2026, le bilan</span><span>Quelle stratégie</span><span>d’investissement pour 2027</span></h1>
+      </div>
+    </div>
+
+    <section class="takeaways" aria-labelledby="takeaways-title">
+      <h2 id="takeaways-title">Au programme du webinaire</h2>
+      <div class="takeaways-list">
+        <article class="takeaway">
+          <span class="takeaway-number" aria-hidden="true">1</span>
+          <h3>Bilan de 2026</h3>
+          <p>Ce qui a pesé sur le MASI, les gagnants et les perdants, et ce que les chiffres révèlent.</p>
+        </article>
+        <article class="takeaway">
+          <span class="takeaway-number" aria-hidden="true">2</span>
+          <h3>Les erreurs fréquentes</h3>
+          <p>Acheter sans thèse, suivre les mouvements du marché ou vendre au plus bas par peur.</p>
+        </article>
+        <article class="takeaway">
+          <span class="takeaway-number" aria-hidden="true">3</span>
+          <h3>Deux principes simples</h3>
+          <p>Acheter une entreprise, pas un ticker, et distinguer son prix de sa valeur, avec un exemple concret.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Form -->
+    <div class="form-section" id="signup">
+      <iframe data-tally-src="https://tally.so/embed/Vp027a?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" width="100%" height="100%" style="border: none; border-radius: 12px;"></iframe>
+    </div>
+
+    <!-- Promise -->
+    <div class="promise">
+      <p>Vous n'avez pas besoin d'être riche pour investir. Vous avez besoin de commencer — et de savoir comment. C'est exactement ce que je vais vous montrer.</p>
+    </div>
+
+  </main>
+
+  <script src="https://tally.so/widgets/embed.js"></script>
+</body>
+</html>
