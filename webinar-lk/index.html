@@ -66,6 +66,44 @@
       box-shadow: 0 8px 18px rgba(0,0,0,0.12);
     }
 
+    .registration-notice {
+      width: 100%;
+      padding: 24px;
+      border: 3px solid var(--orange-dark);
+      border-radius: 12px;
+      background: #FFF7ED;
+      text-align: center;
+      box-shadow: 0 10px 24px rgba(234, 88, 12, 0.16);
+    }
+
+    .registration-notice h2 {
+      margin-bottom: 8px;
+      color: var(--orange-dark);
+      font-size: clamp(20px, 4vw, 26px);
+      line-height: 1.2;
+    }
+
+    .registration-notice p {
+      margin-bottom: 16px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .registration-notice a {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 6px;
+      background: var(--orange-dark);
+      color: var(--white);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .registration-notice a:hover,
+    .registration-notice a:focus-visible {
+      background: #C2410C;
+    }
+
     .page-header span {
       display: block;
       max-width: 900px;
@@ -521,11 +559,16 @@
 <body>
   <header class="page-header">
     <div class="page-header-track">
-      <span>Samedi 19 décembre · 20h00 heure du Maroc · Webinaire GRATUIT</span>
-      <span aria-hidden="true">Samedi 19 décembre · 20h00 heure du Maroc · Webinaire GRATUIT</span>
+    <span>INSCRIPTIONS FERMÉES · LISTE D’ATTENTE OUVERTE</span>
+    <span aria-hidden="true">INSCRIPTIONS FERMÉES · LISTE D’ATTENTE OUVERTE</span>
     </div>
   </header>
   <main>
+  <section class="registration-notice" aria-labelledby="registration-notice-title">
+    <h2 id="registration-notice-title">Les inscriptions à ce webinaire sont fermées</h2>
+    <p>Le sujet vous intéresse ? Rejoignez la liste d’attente pour être informé(e) de la prochaine session.</p>
+    <a href="#signup">Rejoindre la liste d’attente</a>
+  </section>
 
     <!-- Headline & Photo -->
     <div class="hero">
